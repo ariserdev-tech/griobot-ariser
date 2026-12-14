@@ -41,6 +41,12 @@ including the bonus amount, plan price tiers, fee structure, payout limits and r
 
 ## Notes
 
+- **Vercel Web Analytics** is wired in `index.html` with the framework-free snippet
+  (`window.va` stub + `/_vercel/insights/script.js`). The `@vercel/analytics/next`
+  import only applies to Next.js, which this static project does not use.
+  Enable it under **Project → Analytics → Enable** after the first deploy.
+- Custom events sent by `assets/app.js`: `register_click` (every referral CTA,
+  with its page section) and `apk_download`.
 - Plan earnings rates and terms are intentionally not invented: the page states they are shown inside
   the app before activation.
 - A risk disclaimer sits in the footer, since daily credits are not a bank deposit or a guaranteed return.

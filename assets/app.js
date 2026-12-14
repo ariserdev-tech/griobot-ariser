@@ -152,6 +152,38 @@
     });
   }
 
+  /* ── Vercel Web Analytics ─────────────────────
+     The stub in index.html queues calls until the insight script loads.
+     Custom events show up under Analytics → Events in the dashboard. */
+  var track = function (name, data) {
+    if (typeof window.va !== "function") return;
+    window.va("event", { name: name, data: data });
+  };
+
+  var placementOf = function (el) {
+    var host = el.closest("section[id]") || el.closest("header") || el.closest("footer");
+    if (!host) return "global";
+    return host.id || host.tagName.toLowerCase();
+  };
+
+  Array.prototype.forEach.call(
+    document.querySelectorAll('a[href*="ph-gr.com/register"]'),
+    function (link) {
+      link.addEventListener("click", function () {
+        track("register_click", { placement: placementOf(link) });
+      });
+    }
+  );
+
+  Array.prototype.forEach.call(
+    document.querySelectorAll('a[href$=".apk"]'),
+    function (link) {
+      link.addEventListener("click", function () {
+        track("apk_download", { placement: placementOf(link) });
+      });
+    }
+  );
+
   /* ── FAQ: allow only one open at a time ──────── */
   var faqs = Array.prototype.slice.call(document.querySelectorAll(".faq-list .faq"));
   faqs.forEach(function (item) {
