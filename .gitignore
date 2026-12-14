@@ -1,0 +1,14 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Local previews and screenshots
+preview*.png
+*.local.*
+
+# Logs
+*.log
+npm-debug.log*
