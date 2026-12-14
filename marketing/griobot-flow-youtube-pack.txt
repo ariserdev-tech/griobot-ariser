@@ -1,0 +1,450 @@
+=====================================================================
+GRIOBOT — GOOGLE FLOW VIDEO PROMPTS + YOUTUBE SEO PACK
+=====================================================================
+Brand:        Griobot (griobot.com)
+Referral:     https://ph-gr.com/register?code=HNFPR8   (code: HNFPR8)
+Assets:       assets/mark.png  (robot mascot)
+              assets/favicon.png
+              Site screenshots: hero, plan cards, team tree, payout table
+Brand colors: Blue #3060F5 · Deep blue #2447C9 · Gold #FFC83D
+              Dark navy #070D1B · Soft tint #F6F8FE
+Fonts:        Sora (headlines) · Plus Jakarta Sans (body)
+Market:       Philippines · PHP (₱) · GCash + Maya payouts
+Last updated: 2026-12-14
+
+
+=====================================================================
+PART 0 — HOW TO USE THIS FILE
+=====================================================================
+
+1.  Open Google Flow (labs.google/flow) and start a new project.
+2.  Add assets/mark.png as an INGREDIENT image in every generation that
+    shows the mascot. Consistency depends on reusing the same image.
+3.  Generate 8-second clips, then use Extend if a shot needs to be
+    longer. Assemble in CapCut / Premiere / DaVinci.
+4.  Important: AI video cannot render the phone UI or peso numbers
+    cleanly. Generate the robot, background and motion with Flow, then
+    composite the real app screenshots (or bold text) in your editor.
+    Every prompt below already says "no on-screen text" for this reason.
+5.  Do not put the referral link inside the video frame. Keep it in the
+    YouTube description, pinned comment and end screen.
+6.  Use Film A for the main YouTube upload, Film B + Shorts prompts for
+    Reels / TikTok / Shorts, and the vignettes as B-roll or ad cutdowns.
+
+
+=====================================================================
+PART 1 — ASSET AND STYLE RECIPE (paste into every project)
+=====================================================================
+
+CHARACTER LOCK (use with the mascot ingredient image):
+
+  "Keep the robot exactly as in the reference image: a friendly robot
+  with a rounded white head and body, a dark navy visor face, two large
+  glowing cyan oval eyes, a small smiling mouth, a single thin antenna
+  with a glowing gold ball on top, and soft rounded ears. Flat, glossy
+  3D toy style. Do not redesign, recolor or add limbs beyond short
+  rounded arms."
+
+LOOK AND FEEL:
+
+  "Premium 3D motion design, cinematic lighting, soft volumetric haze,
+  glossy plastic materials, subtle depth of field, 24 fps, clean and
+  optimistic. Background is deep navy #070D1B with a faint blue grid.
+  Accents are electric blue #3060F5 and warm gold #FFC83D."
+
+NEGATIVE PROMPT (paste into the negative field every time):
+
+  "text, letters, numbers, captions, subtitles, watermark, logo,
+  distorted face, extra eyes, extra limbs, melting, morphing, flicker,
+  jitter, low resolution, blurry, grainy, oversaturated, horror,
+  creepy, realistic human hands, brand logos, GCash logo, Maya logo,
+  busy background, fast cuts"
+
+
+=====================================================================
+PART 2 — FILM A: MAIN BRAND FILM (16:9, ~20s)
+=====================================================================
+
+PURPOSE:  Hero video for YouTube, the website and Facebook page.
+FORMAT:   1920x1080, 24 fps, 5 shots of ~4s each (generate 8s and trim).
+
+---------------------------------------------------------------------
+SHOT A1 — "Waking up"  (0:00–0:04)
+---------------------------------------------------------------------
+PROMPT:
+  "Cinematic macro shot inside a dark navy room filled with a faint blue
+  grid. A small friendly white robot mascot sits asleep in the center,
+  head tilted down. Its thin gold antenna ball pulses softly like a
+  heartbeat. Fine dust particles drift through a single beam of light.
+  The camera slowly pushes in from a wide shot to a close-up of the
+  glowing antenna. Calm, premium, mysterious mood. No text."
+
+CAMERA:  slow dolly in, 35mm, shallow depth of field.
+AUDIO:   low synth pad, one soft electrical hum.
+
+---------------------------------------------------------------------
+SHOT A2 — "First tap"  (0:04–0:08)
+---------------------------------------------------------------------
+PROMPT:
+  "The robot mascot lifts its head and opens two large glowing cyan oval
+  eyes, then smiles. It raises one short rounded arm and taps a floating
+  translucent square tile in the air. A ripple of electric blue light
+  spreads across the grid floor beneath it and hundreds of tiles light
+  up one by one into the distance. Camera slowly orbits to the right.
+  Joyful, magical, clean 3D motion design. No text."
+
+CAMERA:  30-degree orbit, slight tilt up.
+AUDIO:  soft UI chime on the tap, rising whoosh.
+
+---------------------------------------------------------------------
+SHOT A3 — "The phone rises"  (0:08–0:12)
+---------------------------------------------------------------------
+PROMPT:
+  "Over-the-shoulder shot: the robot watches a sleek floating smartphone
+  rise from the grid floor, tilted toward camera. Its screen glows with
+  an abstract blue interface made of soft rounded shapes and a rising
+  bar chart; keep all screen content abstract and unreadable, no text.
+  The robot's cyan eyes reflect the glow. Gold particles float upward
+  around the phone. Camera slowly pushes in past the robot's shoulder."
+
+CAMERA:  over-the-shoulder dolly in, 50mm.
+AUDIO:   warm pad swell, gentle notification pop.
+
+---------------------------------------------------------------------
+SHOT A4 — "Daily credit lands"  (0:12–0:16)
+---------------------------------------------------------------------
+PROMPT:
+  "Close-up: a single gold ring pulses outward from the phone screen.
+  A small rounded notification badge bounces into frame above the phone
+  with a soft gold glow, completely blank with no text or icons inside.
+  The robot claps once and gives a thumbs up, eyes brightening. Blue and
+  gold light rays sweep across the background grid. Crisp, satisfying,
+  celebratory but tasteful. No text, no numbers."
+
+CAMERA:  static close-up with subtle handheld micro-motion.
+AUDIO:   bright coin-like chime, light percussion hit.
+
+---------------------------------------------------------------------
+SHOT A5 — "End card"  (0:16–0:20)
+---------------------------------------------------------------------
+PROMPT:
+  "Wide hero shot: the robot floats in the center of a clean deep navy
+  space, arms open, smiling. The grid recedes into a soft blue gradient
+  glow behind it. Slow, elegant camera pull-back until the robot is
+  small and centered, leaving generous empty space on the right side
+  for a logo lockup added later. Calm, confident, premium brand ending.
+  No text, no logo."
+
+CAMERA:  slow pull back, symmetrical composition.
+AUDIO:   clean final chord, tail reverb.
+EDIT NOTE: add the Griobot mark + "Your membership, working 24/7." +
+           small "ph-gr.com/register?code=HNFPR8" in your editor.
+
+
+=====================================================================
+PART 3 — FILM B: VERTICAL SHORT (9:16, 12–15s)
+=====================================================================
+
+PURPOSE:  Shorts, Reels, TikTok hooks.
+FORMAT:   1080x1920.
+
+SHOT B1 (0–3s) — HOOK
+  "Extreme close-up, vertical framing: the robot mascot's cyan eyes snap
+  open filling the frame, gold antenna flashing. Quick push in. High
+  energy, crisp 3D. No text."
+  EDIT: overlay hook text "Your plan credits every 24h."
+
+SHOT B2 (3–7s) — THE GRID
+  "Vertical shot: the robot stands on a glowing blue grid that extends
+  upward like a wall of tiles. Tiles flip over one by one, lighting up
+  gold. The robot points upward. Fast, satisfying rhythm. No text."
+
+SHOT B3 (7–11s) — THE PHONE
+  "Vertical shot: a phone spins slowly in the robot's hands, screen an
+  abstract blue glow with a rising chart. Gold particles orbit the phone.
+  The robot looks at the camera and nods. No readable text."
+
+SHOT B4 (11–15s) — CTA
+  "Vertical end card: robot waves at camera, then floats back as the
+  background becomes a clean blue-to-navy gradient with a large empty
+  area in the lower third. Warm gold rim light. No text."
+  EDIT: "Create a free account" + link + code HNFPR8.
+
+
+=====================================================================
+PART 4 — 6-SECOND FEATURE VIGNETTES (B-roll / ads)
+=====================================================================
+
+V1 — DAILY CREDIT
+  "Macro shot of a translucent clock face made of blue light, hands
+  spinning once. On the final tick a gold coin drops through the clock
+  and lands on a glowing phone screen below, sending out a soft gold
+  ripple. Clean 3D, navy background. No text, no numbers."
+
+V2 — REFERRAL TREE
+  "A small glowing tree grows from a blue grid floor: one central node
+  at the bottom, two nodes branching above it, then three above those.
+  Each level lights up in turn — blue, gold, violet — and thin light
+  lines connect them. The robot watches from the side and points. 3D
+  motion design, dark navy. No text, no percent signs."
+
+V3 — DAILY CHECK-IN
+  "Close-up of a floating calendar tile with seven blank rounded cells.
+  One by one the first six fill with soft blue light; the seventh fills
+  with bright gold and pops slightly forward, releasing a small sparkle
+  burst. The robot's hand taps it. Macro, glossy, satisfying. No text."
+
+V4 — WITHDRAWAL
+  "Two rounded blank wallet cards — one blue, one green — float side by
+  side. A phone tilts toward them and a stream of small gold light
+  particles flows from the phone into the cards, which glow brighter.
+  Smooth slow motion, dark navy background, premium fintech mood. No
+  text, no logos."
+
+V5 — SUPPORT
+  "The robot sits at a tiny desk holding a glowing chat bubble, nodding
+  and typing. The bubble pulses softly. Warm desk lamp light, cozy but
+  clean 3D style, dark navy room with faint grid. No text."
+
+V6 — APP / MOBILE
+  "A phone rotates gently in mid-air, screen glowing abstract blue, while
+  the robot peeks out from behind it and smiles. Blue and gold studio
+  lighting, soft reflections, premium product-shot style. No text."
+
+
+=====================================================================
+PART 5 — END CARDS AND THUMBNAILS
+=====================================================================
+
+FLOW PROMPT (clean background plate for text):
+  "Empty premium end-card background: deep navy #070D1B with a faint
+  blue grid fading toward the center, a soft electric-blue radial glow
+  at the bottom, and a few slow floating gold particles. No text, no
+  objects, no logo. 16:9 and 9:16 versions."
+
+THUMBNAIL 1 prompt:
+  "Close-up of the robot mascot on the right third of the frame, looking
+  excited with bright cyan eyes, gold antenna glowing, pointing left at
+  empty space. Left two thirds are clean dark navy with a soft blue grid.
+  Strong rim lighting, high contrast, YouTube thumbnail energy. No text."
+  OVERLAY: "DAILY CREDITS?" (3 words max, Sora Bold, gold on navy).
+
+THUMBNAIL 2 prompt:
+  "Robot holding a phone toward the camera, phone screen a bright blue
+  glow, gold coins orbiting. Face clearly visible and friendly. Dark navy
+  background with grid. High contrast, centered subject. No text."
+  OVERLAY: "₱100 MIN WITHDRAWAL".
+
+
+=====================================================================
+PART 6 — FLOW SETTINGS CHEAT SHEET
+=====================================================================
+
+- Model: latest Veo available in Flow. Resolution 1080p, 24 fps.
+- Aspect: 16:9 for YouTube, 9:16 for Shorts/Reels. Generate both.
+- Duration: 8s per generation; use Extend for 12–20s shots.
+- Ingredients: always attach assets/mark.png for mascot shots.
+- Keep the same seed / project when generating related shots so the
+  character and lighting stay consistent.
+- Generate 3–4 variants per shot; pick the cleanest motion.
+- No readable text in any generation — all copy goes on in the editor.
+- Sound: if audio is generated, keep it instrumental; add voiceover and
+  music in the editor for full control.
+- Export: H.264, 1080p, 8–12 Mbps.
+
+
+=====================================================================
+PART 7 — YOUTUBE SEO PACKAGE
+=====================================================================
+
+---------------------------------------------------------------------
+7.1  TITLE OPTIONS (pick one; keep under ~70 characters)
+---------------------------------------------------------------------
+1. Griobot Philippines: Daily Plans, GCash Payouts & Referral Bonus
+2. How Griobot Works in the Philippines (Full 2026 Walkthrough)
+3. Griobot Review: Daily Membership Plans + GCash & Maya Withdrawals
+4. Earn Daily With Griobot? Plans, Payouts & Referral Code Explained
+5. Griobot Tutorial 2026: Sign Up, Top Up, Activate a Plan, Withdraw
+
+Best default:
+  Griobot Philippines: Daily Plans, GCash Payouts & Referral Bonus
+
+---------------------------------------------------------------------
+7.2  DESCRIPTION (copy-paste, edit timestamps to match your edit)
+---------------------------------------------------------------------
+
+Griobot is a membership platform in the Philippines built around simple
+daily plans. In this video I walk through exactly how it works: how to
+create an account, top up with GCash or Maya, activate a plan, collect
+the daily credit, and request a withdrawal — plus the 3-level referral
+program and the ₱50 welcome bonus.
+
+👉 Create your account (referral code HNFPR8):
+https://ph-gr.com/register?code=HNFPR8
+
+WHAT YOU'LL LEARN
+• What a "daily plan" actually is and how the 24-hour credit works
+• The four plan tiers: Starter, Growth, Pro and Elite
+• Minimum top-up (₱300) and minimum withdrawal (₱100)
+• Withdrawal fees (5% + ₱5), limits and 24/7 request window
+• How the 30% / 2% / 1% referral rewards are calculated
+• Daily check-in, gift codes and lottery rounds
+• The Android app (v1.0.0, 3.1 MB, Android 5.1+)
+
+CHAPTERS
+00:00 Intro — what is Griobot?
+00:40 Creating your account + ₱50 welcome bonus
+01:20 Topping up with GCash or Maya
+02:05 Activating a daily plan
+02:50 How the 24-hour credit works
+03:30 Withdrawing your balance
+04:10 Referral program explained (30% / 2% / 1%)
+05:00 Check-in, gift codes and lottery
+05:30 Final thoughts and who this is for
+
+KEY DETAILS
+Currency: Philippine peso (₱). Payouts: GCash and Maya.
+Top-up range: ₱300 – ₱500,000. Withdrawal: ₱100 minimum,
+₱50,000 maximum per request, 5% + ₱5 fee, unlimited requests, 24/7.
+Referral commissions apply to each member's FIRST product purchase only.
+Support hours: 09:00–21:00 PHT.
+
+DISCLOSURE
+This video contains my referral link. If you sign up through it, I may
+receive a referral reward at no extra cost to you.
+
+IMPORTANT
+Membership plans involve risk. Daily credits depend on the plan term and
+platform performance and are not a bank deposit or a guaranteed return.
+Only use money you can afford to risk. This video is for information
+only and is not financial advice. Must be 18+.
+
+#Griobot #Philippines #GCash #Maya #ReferralBonus #DailyPlans
+
+---------------------------------------------------------------------
+7.3  TAGS (paste into YouTube tags field, comma separated)
+---------------------------------------------------------------------
+griobot, griobot philippines, griobot review, griobot tutorial,
+griobot referral code, griobot app, daily plan app philippines,
+membership platform philippines, gcash payout app, maya payout,
+gcash withdrawal, referral bonus philippines, daily earnings app,
+philippines online membership, griobot how it works, griobot plans,
+gridbot philippines, passive income philippines, gcash earn app,
+philippines 2026
+
+---------------------------------------------------------------------
+7.4  SCRIPT — MAIN VIDEO (about 6 minutes)
+---------------------------------------------------------------------
+
+[00:00] HOOK — face cam or robot B-roll (Film A1/A2)
+VO: "What if your membership didn't just sit there — but did something
+every single day? This is Griobot, a membership platform built around
+daily plans here in the Philippines. In the next few minutes I'll show
+you exactly how it works, what it costs, and how the payouts actually
+land in GCash or Maya."
+
+[00:25] WHAT IT IS (B-roll: site hero, plan cards)
+VO: "Griobot is a membership platform. You activate a plan using your
+member balance, and that plan credits your balance automatically every
+24 hours for its whole term. You can run more than one plan at a time,
+and you can request a withdrawal whenever you want."
+
+[00:50] SIGN UP (screen recording)
+VO: "Registration takes about a minute. You sign up with your mobile
+number, and new members get a ₱50 welcome bonus credited to the member
+balance — no deposit needed. I'll leave my referral code in the
+description; using it supports the channel at no extra cost to you."
+
+[01:20] TOP UP (screen recording: GCash / Maya)
+VO: "To activate a plan you top up first. The minimum is ₱300 and the
+maximum is ₱500,000. You pay through GCash or Maya, transfer the exact
+amount shown in your order, and keep the receipt. Once the payment is
+verified, the balance appears in your account."
+
+[01:55] PLANS (B-roll: plan section)
+VO: "There are four price tiers. Starter runs from zero to ₱300, Growth
+from ₱300 to ₱1,000, Pro from ₱1,000 to ₱5,000, and Elite from ₱5,000
+up. Every tier works the same way: activate, get credited every 24
+hours for the term, and keep your payout options open the whole time.
+The exact rate and term for each plan are shown in the app before you
+activate — read them before you commit."
+
+[02:45] WITHDRAWALS (screen recording + payout table B-roll)
+VO: "Withdrawals are open 24/7. The minimum is ₱100, the maximum per
+request is ₱50,000, and the fee is 5% plus a fixed ₱5. There's no limit
+on how many withdrawals you make, and you need at least one active plan
+to request one."
+
+[03:30] REFERRAL (B-roll: team tree)
+VO: "The referral program pays three levels deep: 30% on your direct
+invites, 2% on level two, and 1% on level three. One important detail —
+commissions are based on each member's first product purchase only.
+Later purchases by the same person don't add commission."
+
+[04:15] EXTRAS (B-roll: check-in vignette, gift codes, lottery)
+VO: "On top of plans there's a daily check-in bonus, gift codes you can
+redeem, and lottery rounds inside the app. Small extras, but they keep
+the account active between credits."
+
+[04:45] APP (B-roll: phone)
+VO: "There's an Android app, version 1.0.0, about 3.1 megabytes, and it
+runs on Android 5.1 and up. The full platform also works in a browser,
+so you don't need to install anything."
+
+[05:15] CLOSE (Film A5 end card)
+VO: "That's Griobot in full. If you want to try it, the link and code
+are in the description. Start small, read the plan terms, and only use
+money you can afford to risk. Thanks for watching — subscribe if you
+want the next walkthrough."
+
+ON-SCREEN DISCLAIMER (last 5 seconds):
+  "Membership plans involve risk. Not a guaranteed return. Not
+   financial advice. 18+."
+
+---------------------------------------------------------------------
+7.5  SHORTS SCRIPT (30 seconds)
+---------------------------------------------------------------------
+0–3s   HOOK:    "Your membership credits every 24 hours. Here's how."
+3–10s  SETUP:   "Create an account — you get a ₱50 welcome bonus."
+10–18s PLANS:   "Top up from ₱300, pick a plan, activate it, done."
+18–24s PAYOUT:  "Withdraw from ₱100 to GCash or Maya, 24/7."
+24–30s CTA:     "Code HNFPR8 in the description. Start small."
+TEXT ON SCREEN: one line per beat, max 6 words, gold on navy.
+
+---------------------------------------------------------------------
+7.6  PINNED COMMENT
+---------------------------------------------------------------------
+Referral code: HNFPR8
+Sign up here: https://ph-gr.com/register?code=HNFPR8
+Questions? Drop them below — I answer as many as I can.
+Reminder: plans carry risk, only use funds you can afford to lose.
+
+---------------------------------------------------------------------
+7.7  THUMBNAIL + METADATA CHECKLIST
+---------------------------------------------------------------------
+- Thumbnail: robot on the right, 3–4 word text on the left, navy bg.
+- First 150 characters of the description contain "Griobot" and
+  "Philippines" — that's what shows in search results.
+- Filename before upload: griobot-philippines-daily-plans-gcash.mp4
+- Subtitles: upload a .srt (YouTube indexes captions).
+- End screen: link to the plans video + subscribe button.
+- Playlist: "Griobot Guides" — add every upload to it.
+- Community post: 9:16 clip + poll "Which plan tier should I review?"
+- A/B test two titles for 7 days, keep the better CTR.
+
+
+=====================================================================
+PART 8 — COMPLIANCE / SAFETY NOTES
+=====================================================================
+
+- YouTube restricts content that promises guaranteed income. Say
+  "daily credits", "plan terms", "withdrawal limits" — never "guaranteed
+  profit", "risk-free" or specific earnings you were not paid.
+- Always disclose the referral link in the description and on screen
+  where required.
+- Do not show other people's balances, phone numbers or payout receipts.
+- Keep the risk disclaimer in the description and end card.
+- Age-gate messaging: 18+.
+- If you show GCash or Maya, avoid their logos in the thumbnail; use
+  plain text labels instead.
+=====================================================================
